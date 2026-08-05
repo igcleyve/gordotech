@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gordo Tech | Assistência e Vendas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="inicio">
+
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container header-inner">
+            <a href="#inicio" class="logo-link">
+                <img src="logo.jpg" alt="Logo Gordo Tech" class="logo-img">
+            </a>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                    <li><a href="#vitrine" class="nav-link">Loja</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+
+            <a href="#contato" class="btn-header-orange desktop-only">WhatsApp</a>
+        </div>
+    </header>
+
+    <!-- Banner Principal -->
+    <section class="hero fade-in">
+        <div class="container hero-inner">
+            <div class="hero-text">
+                <h2>A Melhor Assistência quando o assunto é <span class="highlight-blue">Celulares e Notebooks!</span></h2>
+                <p>Assitencia Tecnica Android iPhone e NOtebooks. Aparelhos novos e seminovos com garantia e procedência.</p>
+                <a href="#contato" class="btn-glow-green">
+                    Falar no WhatsApp
+                </a>
+            </div>
+            
+            <div class="hero-image">
+                <div class="soft-logo-container">
+                    <img src="logo.jpg" alt="Gordo Tech" class="hero-logo-large">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços (AGORA COM O EFEITO HOVER MOUSE) -->
+    <section id="servicos" class="container section-padding fade-in">
+        <h2 class="section-title">Nossos Trabalhos</h2>
+        <div class="grid">
+            
+            <!-- Aparelho 1 -->
+            <div class="card">
+                <h3>📱 Troca de Tela</h3>
+                <div class="hover-gallery">
+                    <img src="aparelho1.png" alt="Antes" class="img-antes">
+                    <img src="aparelho2.png" alt="Depois" class="img-depois">
+                    <span class="badge-foto badge-antes">Antes</span>
+                    <span class="badge-foto badge-depois">Depois</span>
+                </div>
+                <p class="hint-arraste">👉 Passe o mouse (ou toque) para ver o resultado</p>
+            </div>
+
+            <!-- Aparelho 2 -->
+            <div class="card">
+                <h3>📱 Troca de Traseira</h3>
+                <div class="hover-gallery">
+                    <img src="aparelho3.png" alt="Aparelho 2 Antes" class="img-antes">
+                    <img src="aparelho4.png" alt="Aparelho 2 Depois" class="img-depois">
+                    <span class="badge-foto badge-antes">Antes</span>
+                    <span class="badge-foto badge-depois">Depois</span>
+                </div>
+                <p class="hint-arraste">👉 Passe o mouse (ou toque) para ver o resultado</p>
+            </div>
+
+            <!-- Aparelho 3 -->
+            <div class="card">
+                <h3>🔋 Troca de Bateria</h3>
+                <div class="hover-gallery">
+                    <img src="aparelho5.png" alt="Aparelho 3 Antes" class="img-antes">
+                    <img src="aparelho5.png" alt="Aparelho 3 Depois" class="img-depois">
+                    <span class="badge-foto badge-antes">Antes</span>
+                    <span class="badge-foto badge-depois">Depois</span>
+                </div>
+                <p class="hint-arraste">👉 Passe o mouse (ou toque) para ver o resultado</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Vitrine de Produtos -->
+    <section id="vitrine" class="container section-padding fade-in">
+        <h2 class="section-title">Destaques da Loja</h2>
+        <div class="grid" id="lista-produtos">
+            <!-- Os produtos serão gerados dinamicamente pelo JavaScript -->
+        </div>
+    </section>
+
+    <!-- Seção de Contato -->
+    <section id="contato" class="container section-padding fade-in">
+        <h2 class="section-title">Entre em Contato</h2>
+        
+        <div class="contato-container">
+            <div class="contato-info-lateral">
+                <h3>📍 Onde estamos</h3>
+                <p>Povoado Mangue Grande, Boquim - SE</p>
+                <p>Atendemos toda a região!</p>
+
+                <h3 style="margin-top: 20px;">📱 Redes Sociais</h3>
+                <p>Acompanhe nossos trabalhos:</p>
+                <a href="https://instagram.com/gordotech01" target="_blank" class="link-insta">@gordotech01</a>
+            </div>
+
+            <div class="contato-form-box">
+                <h3>Descreva seu problema ou sua dúvida</h3>
+                <p style="margin-bottom: 15px; color: #b3b3b3; font-size: 0.9rem;">Preencha os dados abaixo e enviaremos direto para o nosso WhatsApp.</p>
+                
+                <form id="form-orcamento">
+                    <input type="text" id="cliente-nome" placeholder="Seu nome completo" required>
+                    <textarea id="cliente-problema" rows="4" placeholder="Aparelho e qual o defeito? Ex: Meu iPhone 11 não está carregando...
+Com dúvida? Ex: Preciso de capa para o A56" required></textarea>
+                    
+                    <div class="form-botoes">
+                        <button type="submit" class="btn-glow-green">Enviar no WhatsApp</button>
+                        <a href="#inicio" class="btn-voltar" id="btn-voltar-topo">Voltar ao Início</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Botão Flutuante -->
+    <a href="#" class="float-whatsapp" id="btn-whatsapp-geral" target="_blank">💬</a>
+
+    <footer>
+        <p>&copy; 2026 Gordo Tech. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
