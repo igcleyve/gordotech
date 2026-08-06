@@ -1,4 +1,4 @@
-// ATENÇÃO: Substitua pelo número real da assistência (DDD + Número)
+
 const NUMERO_WHATSAPP = "5579996522891"; 
 
 const produtos = [
